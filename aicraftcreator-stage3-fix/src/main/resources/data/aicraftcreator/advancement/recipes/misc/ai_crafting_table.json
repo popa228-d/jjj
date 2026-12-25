@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_table": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:crafting_table"
+          }
+        ]
+      }
+    },
+    "has_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "aicraftcreator:ai_crafting_table"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_table",
+      "has_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "aicraftcreator:ai_crafting_table"
+    ]
+  }
+}

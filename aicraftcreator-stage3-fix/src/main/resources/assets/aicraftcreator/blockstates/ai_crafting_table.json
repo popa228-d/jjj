@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "aicraftcreator:block/ai_crafting_table"
+    }
+  }
+}
